@@ -20,10 +20,10 @@
 
 ### 🍓 A little about me
 
- 🌷 A 2026 Computer Science graduate
- 📊 Interested in Data Analytics and Business Intelligence
- 💻 Learning and building projects with real-world datasets
- 🌸 Currently improving my SQL, Python and Power BI skills
+ -🌷 A 2026 Computer Science graduate
+ -📊 Interested in Data Analytics and Business Intelligence
+ -💻 Learning and building projects with real-world datasets
+ -🌸 Currently improving my SQL, Python and Power BI skills
 
 ### 🎀 My Tech Stack
 <p align="center">
@@ -33,10 +33,7 @@
   <img src="https://img.shields.io/badge/Excel-FCE4EC?style=for-the-badge&logo=microsoftexcel&logoColor=8A3F59"/>
   <img src="https://img.shields.io/badge/Tableau-F4B6C8?style=for-the-badge&logo=tableau&logoColor=8A3F59"/>
 </p>
-- 🌷 Power BI
-- 📊 SQL
-- 💻 Tableau
-- 🌸 Excel
+
 
 
 ### 🧁 Featured Projects
