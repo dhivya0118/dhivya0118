@@ -46,7 +46,6 @@
 
 [Explore Portfolio](https://curiopop.vercel.app/)
 
-### 🌷 GitHub Stats
 
 
 <h3 align="center">🌷 My GitHub Statistics</h3>
