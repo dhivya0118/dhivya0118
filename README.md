@@ -76,7 +76,15 @@
   </g>
 </svg>
 
+## 💌 A Little Note for You
 
+<p align="center">
+  <img src="./quote-card.svg" width="85%" alt="A little pink reminder"/>
+</p>
+
+<p align="center">
+  <i>a little inspiration goes a long way ♡</i>
+</p>
 
 </div>
 
