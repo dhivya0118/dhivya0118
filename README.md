@@ -5,6 +5,11 @@
 
 # 𐙚 Hello, I'm Dhivya! ♡
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=C76B89&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst+%E2%99%A1;SQL+is+my+comfort+language;Turning+data+into+stories+%F0%9F%8D%93;Learning+something+new+every+day" alt="Typing animation"/>
+</p>
+
+
 ### Data Analytics Enthusiast | 2026 Computer Science Graduate
 
 *Turning data into stories, one query at a time.*
