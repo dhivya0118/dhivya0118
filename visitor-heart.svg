@@ -1,1 +1,22 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="190" viewBox="0 0 260 190">
+  <path d="M130 170 C105 148 25 95 25 57 C25 5 95 5 130 52 C165 5 235 5 235 57 C235 95 155 148 130 170Z"
+        fill="#FFF0F4" stroke="#F4B6C8" stroke-width="5"/>
+
+  <text x="130" y="78" text-anchor="middle"
+        font-family="Georgia" font-size="17" fill="#A64F70">
+    ♡ Visitors ♡
+  </text>
+
+  <text x="130" y="112" text-anchor="middle"
+        font-family="Georgia" font-size="27" font-weight="bold"
+        fill="#C76B89">
+    VISITS
+  </text>
+
+  <text x="130" y="137" text-anchor="middle"
+        font-family="Georgia" font-size="13" fill="#A64F70">
+    thank you for visiting!
+  </text>
+</svg>
+
