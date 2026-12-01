@@ -65,14 +65,6 @@
   <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Sweet Visitors"/>
 </p>
 
-
-
-### 🍓 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Sweet Visitors"/>
-</p>
-
 ## 💌 A Little Note for You
 
 <p align="center">
