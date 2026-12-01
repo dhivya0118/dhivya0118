@@ -42,6 +42,8 @@
 ---
 
 *Thanks for stopping by! Have a sweet day ♡*
+### 🍓 Profile Visitors
 
+<img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Profile views"/>
 </div>
 
