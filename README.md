@@ -58,14 +58,25 @@
 
 <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Profile views"/>
 
-<h2 align="center">💌 A Little Note for You</h2>
+
+---
+
+*Thanks for stopping by! Have a sweet day ♡*
+
+### 🍓 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Profile views"/>
+</p>
+
+## 💌 A Little Note for You
 
 <p align="center">
   <img src="https://codequote.vercel.app/api/quote.svg?theme=rosepine&font=serif&width=700" width="85%" alt="Random coding quote"/>
 </p>
 
 <p align="center">
-  <i> a little inspiration goes a long way ♡ </i>
+  <i>a little inspiration goes a long way ♡</i>
 </p>
 
 </div>
