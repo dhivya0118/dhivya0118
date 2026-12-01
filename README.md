@@ -33,7 +33,10 @@
   <img src="https://img.shields.io/badge/Excel-FCE4EC?style=for-the-badge&logo=microsoftexcel&logoColor=8A3F59"/>
   <img src="https://img.shields.io/badge/Tableau-F4B6C8?style=for-the-badge&logo=tableau&logoColor=8A3F59"/>
 </p>
-`SQL` · `Python` · `Power BI` · `Excel` · `Tableau`
+- 🌷 Power BI
+- 📊 SQL
+- 💻 Tableau
+- 🌸 Excel
 
 
 ### 🧁 Featured Projects
