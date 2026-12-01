@@ -76,15 +76,54 @@
   </g>
 </svg>
 
-## 💌 A Little Note for You
 
-<p align="center">
-  <img src="./quote-card.svg" width="85%" alt="A little pink reminder"/>
-</p>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="260" viewBox="0 0 900 260">
 
-<p align="center">
-  <i>a little inspiration goes a long way ♡</i>
-</p>
+  <!-- Full pink background -->
+  <rect x="0" y="0" width="900" height="260"
+        rx="28" fill="#FFF0F4"/>
+
+  <!-- Rose pink border -->
+  <rect x="7" y="7" width="886" height="246"
+        rx="24" fill="none"
+        stroke="#F4B6C8" stroke-width="4"/>
+
+  <!-- Decorative hearts -->
+  <g fill="#C76B89" font-family="Georgia" font-size="30">
+    <text x="45" y="55">♡</text>
+    <text x="820" y="220">♡</text>
+  </g>
+
+  <!-- Quote text -->
+  <g text-anchor="middle" font-family="Georgia, serif">
+
+    <text x="450" y="75"
+          font-size="25" letter-spacing="3"
+          fill="#C76B89">
+      A LITTLE REMINDER
+    </text>
+
+    <text x="450" y="135"
+          font-size="29" font-style="italic"
+          fill="#A64F70">
+      "Data tells a story.
+    </text>
+
+    <text x="450" y="175"
+          font-size="29" font-style="italic"
+          fill="#A64F70">
+      Curiosity helps us discover it."
+    </text>
+
+    <text x="450" y="220"
+          font-size="18" fill="#C76B89">
+      Keep learning · Keep growing · Keep creating ♡
+    </text>
+
+  </g>
+</svg>
+
 
 </div>
 
