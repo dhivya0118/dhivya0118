@@ -98,32 +98,6 @@
   <!-- Quote text -->
   <g text-anchor="middle" font-family="Georgia, serif">
 
-    <text x="450" y="75"
-          font-size="25" letter-spacing="3"
-          fill="#C76B89">
-      A LITTLE REMINDER
-    </text>
-
-    <text x="450" y="135"
-          font-size="29" font-style="italic"
-          fill="#A64F70">
-      "Data tells a story.
-    </text>
-
-    <text x="450" y="175"
-          font-size="29" font-style="italic"
-          fill="#A64F70">
-      Curiosity helps us discover it."
-    </text>
-
-    <text x="450" y="220"
-          font-size="18" fill="#C76B89">
-      Keep learning · Keep growing · Keep creating ♡
-    </text>
-
-  </g>
-</svg>
-
 
 </div>
 
