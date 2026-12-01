@@ -51,7 +51,7 @@
 <h3 align="center">🌷 My GitHub Statistics</h3>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=dhivya0118&show_icons=true&bg_color=FFF5F7&title_color=C76B89&text_color=A64F70&icon_color=E8A0B5&border_color=F4B6C8&hide_border=false" height="165"/>
+ 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhivya0118&layout=compact&bg_color=FFF5F7&title_color=C76B89&text_color=A64F70&border_color=F4B6C8&hide_border=false" height="165"/>
 </p>
 
