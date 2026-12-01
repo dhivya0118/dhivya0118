@@ -62,15 +62,27 @@
 </p>
 
 
-## 💌 A Little Note for You
 
-<p align="center">
-  <img src="https://codequote.vercel.app/api/quote.svg?theme=rosepine&font=serif&width=700" width="85%" alt="Random coding quote"/>
-</p>
+<h2 align="center">💌 A Little Note for You</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" bgcolor="#FFF0F4">
+      <br/>
+      <h3>♡ A little reminder ♡</h3>
+      <p>
+        <i>"Data tells a story. Curiosity helps us discover it."</i>
+      </p>
+      <p>🌷 Keep learning. Keep growing. Keep creating. 🍓</p>
+      <br/>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <i>a little inspiration goes a long way ♡</i>
 </p>
+
 
 </div>
 
