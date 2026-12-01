@@ -21,8 +21,15 @@
 - 🌸 Currently improving my SQL, Python and Power BI skills
 
 ### 🎀 My Tech Stack
-
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-F4B6C8?style=for-the-badge&logo=mysql&logoColor=8A3F59"/>
+  <img src="https://img.shields.io/badge/Python-FCE4EC?style=for-the-badge&logo=python&logoColor=8A3F59"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F4B6C8?style=for-the-badge&logo=powerbi&logoColor=8A3F59"/>
+  <img src="https://img.shields.io/badge/Excel-FCE4EC?style=for-the-badge&logo=microsoftexcel&logoColor=8A3F59"/>
+  <img src="https://img.shields.io/badge/Tableau-F4B6C8?style=for-the-badge&logo=tableau&logoColor=8A3F59"/>
+</p>
 `SQL` · `Python` · `Power BI` · `Excel` · `Tableau`
+
 
 ### 🧁 Featured Projects
 
