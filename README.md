@@ -63,25 +63,19 @@
 
 
 
-<h2 align="center">💌 A Little Note for You</h2>
 
-<table align="center">
-  <tr>
-    <td align="center" bgcolor="#FFF0F4">
-      <br/>
-      <h3>♡ A little reminder ♡</h3>
-      <p>
-        <i>"Data tells a story. Curiosity helps us discover it."</i>
-      </p>
-      <p>🌷 Keep learning. Keep growing. Keep creating. 🍓</p>
-      <br/>
-    </td>
-  </tr>
-</table>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <rect width="900" height="260" rx="28" fill="#FFF0F4"/>
+  <rect x="8" y="8" width="884" height="244" rx="23" fill="none" stroke="#F4B6C8" stroke-width="3"/>
 
-<p align="center">
-  <i>a little inspiration goes a long way ♡</i>
-</p>
+  <g text-anchor="middle" font-family="Georgia, serif">
+    <text x="450" y="72" font-size="25" fill="#C76B89">♡ A LITTLE REMINDER ♡</text>
+    <text x="450" y="135" font-size="29" font-style="italic" fill="#A64F70">"Data tells a story.</text>
+    <text x="450" y="175" font-size="29" font-style="italic" fill="#A64F70">Curiosity helps us discover it."</text>
+    <text x="450" y="220" font-size="19" fill="#C76B89">Keep learning · Keep growing · Keep creating</text>
+  </g>
+</svg>
+
 
 
 </div>
