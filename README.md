@@ -54,20 +54,13 @@
 ---
 
 *Thanks for stopping by! Have a sweet day ♡*
-### 🍓 Profile Visitors
-
-<img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Profile views"/>
-
-
----
-
-*Thanks for stopping by! Have a sweet day ♡*
 
 ### 🍓 Profile Visitors
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=dhivya0118&label=Sweet%20Visitors&color=E8A0B5&style=flat" alt="Sweet Visitors"/>
 </p>
+
 
 ## 💌 A Little Note for You
 
