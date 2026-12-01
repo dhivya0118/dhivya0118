@@ -1,1 +1,17 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="25" fill="#f9e6eb"/>
+  <rect x="15" y="15" width="1170" height="270" rx="20" fill="#fffaf7"/>
+  <g text-anchor="middle" font-family="Georgia,serif">
+    <text x="600" y="100" font-size="24" fill="#c47b90" letter-spacing="4">A LITTLE CORNER OF THE INTERNET</text>
+    <text x="600" y="170" font-size="58" font-weight="bold" fill="#a64f70">hello, i'm dhivya! ♡</text>
+    <text x="600" y="220" font-size="23" fill="#b87589">turning data into stories, one query at a time</text>
+  </g>
+  <g font-size="48">
+    <text x="75" y="100">♡</text>
+    <text x="1080" y="230">♡</text>
+    <text x="100" y="250">✿</text>
+    <text x="1080" y="90">✿</text>
+  </g>
+</svg>
+
