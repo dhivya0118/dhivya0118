@@ -20,10 +20,10 @@
 
 ### 🍓 A little about me
 
-- 🌷 A 2026 Computer Science graduate
-- 📊 Interested in Data Analytics and Business Intelligence
-- 💻 Learning and building projects with real-world datasets
-- 🌸 Currently improving my SQL, Python and Power BI skills
+ 🌷 A 2026 Computer Science graduate
+ 📊 Interested in Data Analytics and Business Intelligence
+ 💻 Learning and building projects with real-world datasets
+ 🌸 Currently improving my SQL, Python and Power BI skills
 
 ### 🎀 My Tech Stack
 <p align="center">
